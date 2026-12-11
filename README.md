@@ -1,36 +1,71 @@
-# Samy Gamal Elshaeir
+# سامي جمال
 
-Third-year computer science student at King Salman International University, Egypt. I build small things end to end and put them where people can open them: a Flutter app with a real Firebase backend, a Python tool that controls a laptop with hand gestures, and a text-classification experiment that compares models.
+طالب علوم حاسب في جامعة الملك سلمان الدولية، سنة تالتة، متخرج 2028.
 
-Open to freelance Flutter and Python work, remote, on Cairo time.
+بابني تطبيقات صغيرة كاملة: الفكرة، والكود، والنسخة اللي الناس تنزّلها. أغلبها بايثون
+وكاميرا، وفيه واحد Flutter على Firebase. بحب الحاجة اللي تفتح وتشتغل من غير حساب ومن
+غير نت.
 
-## What I've built
+## اللي بنيته
 
-### Medical appointment app (Flutter, Firebase)
+### Body Dots — جسمك على الشاشة، بالعربي
 
-Patient and doctor accounts, specialty search, doctor listings and appointments, backed by Firestore and Firebase Auth, deployed on Firebase Hosting.
+![Body Dots](https://raw.githubusercontent.com/samygamalelshaeir-lab/body-dots/main/docs/shots/distance.png)
 
-Live demo: https://medical-appointment-demo-19795.web.app
+الكاميرا بتشوف اللي واقف قدامها وترسمه كنقط متوصلة بخطوط، وبعدين تقيس الطول (بعد
+معايرة مرة واحدة) والوزن اللي بتكتبه، وميل الكتفين والجذع، وفرق طول الرجلين، وزاوية
+الركبة، وزاوية الراس والرقبة من الجنب، وتطلع تقرير PDF بالعربي، وكل قياس جنبه المدى
+المنشور اللي بيتقارن بيه ومصدره. مش جهاز طبي ومش بيشخّص.
 
-The booking step is currently broken by a missing Firestore index and is being fixed, so treat the demo as a work in progress.
+[الكود](https://github.com/samygamalelshaeir-lab/body-dots) · [نزّل الـ exe](https://github.com/samygamalelshaeir-lab/body-dots/releases/latest)
 
-### HandControl (Python, computer vision)
+### Hand Control — لابك بإيدك
 
-Control a laptop with hand gestures from the webcam. MediaPipe tracks 21 hand landmarks per frame, OpenCV reads the camera, pyautogui sends the key presses. Five gestures, packaged as a single Windows .exe.
+![Hand Control](https://raw.githubusercontent.com/samygamalelshaeir-lab/hand-control/main/docs/shots/hand-control.png)
 
-Repo: https://github.com/samygamalelshaeir-lab/hand-control
+كاميرا اللاب بتقرا حركة إيدك وتحوّلها لماوس وكيبورد: 20 حركة، من الكف المفتوح
+للقرصة للسكرول وتغيير النوافذ. MediaPipe بيلقط 21 نقطة في الإيد، و pyautogui بينفّذ،
+والبرنامج كله في exe واحد لويندوز.
 
-### Fake news detection (scikit-learn)
+[الكود](https://github.com/samygamalelshaeir-lab/hand-control) · [نزّل الـ exe](https://github.com/samygamalelshaeir-lab/hand-control/releases/latest)
 
-Three classifiers compared on 44,898 news articles with TF-IDF features (5,000 features, 1-2 word n-grams), stratified 80/20 split, scored on an 8,980-article hold-out.
+### حاجات تانية
 
-Repo: https://github.com/samygamalelshaeir-lab/Fake-New-Detection-Project
+- **Medical appointment app** — تطبيق مواعيد طبية بـ Flutter و Firebase: حسابات دكاترة
+  ومرضى، بحث بالتخصص، وحجز. [ديمو مباشر](https://medical-appointment-demo-19795.web.app)
+  · [الكود](https://github.com/samygamalelshaeir-lab/medical-appointment-system)
+- **Fake news detection** — مقارنة 3 موديلات scikit-learn على 44,898 خبر بـ TF-IDF،
+  والنتيجة على 8,980 خبر مش داخلين في التدريب.
+  [الكود](https://github.com/samygamalelshaeir-lab/Fake-New-Detection-Project)
 
-## Tools I work with
+## الأدوات اللي بستخدمها
 
-Dart and Flutter, Python, C++ and Java from coursework, Firebase Auth, Firestore and Firebase Hosting, MediaPipe, OpenCV, scikit-learn, Git and GitHub.
+Python, Flutter و Dart, C++ و Java من الكلية, OpenCV و MediaPipe, scikit-learn,
+Firebase (Auth, Firestore, Hosting), Git و GitHub, PyInstaller.
 
-## Elsewhere
+## بدوّر على إيه
 
-- Fiverr: https://www.fiverr.com/samygamalelshae
-- LinkedIn: https://www.linkedin.com/in/samy-gamal-elshaeir-181b48357
+تدريب (internship) في Flutter أو الويب أو الأمن السيبراني، عن بعد أو في مصر. ومفتوح
+لشغل حر صغير في Flutter و Python.
+
+## إزاي تكلمني
+
+- جيت هاب: [@samygamalelshaeir-lab](https://github.com/samygamalelshaeir-lab)
+- LinkedIn: [samy-gamal-elshaeir](https://www.linkedin.com/in/samy-gamal-elshaeir-181b48357)
+- Fiverr: [samygamalelshae](https://www.fiverr.com/samygamalelshae)
+
+---
+
+## English
+
+Computer science student at King Salman International University, Egypt. Third year,
+graduating 2028. I build small projects end to end and put them where people can open
+them: Body Dots (webcam body tracking with posture measurements and an Arabic PDF
+report), Hand Control (twenty hand gestures that drive the mouse and keyboard), a
+Flutter and Firebase appointment app, and a scikit-learn text classification
+comparison.
+
+I like software that opens and works: no account, no setup, no internet.
+
+**Looking for** an internship in Flutter, web or security, remote or in Egypt, and open
+to small freelance Flutter and Python work.
