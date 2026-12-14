@@ -1,71 +1,86 @@
-# سامي جمال
+# Samy Gamal Elshaeir
 
-طالب علوم حاسب في جامعة الملك سلمان الدولية، سنة تالتة، متخرج 2028.
+Computer science student at King Salman International University in Egypt, third
+year, graduating 2028.
 
-بابني تطبيقات صغيرة كاملة: الفكرة، والكود، والنسخة اللي الناس تنزّلها. أغلبها بايثون
-وكاميرا، وفيه واحد Flutter على Firebase. بحب الحاجة اللي تفتح وتشتغل من غير حساب ومن
-غير نت.
+I build small apps end to end: the idea, the code, and the version people can
+actually download and run. Most of them are Python and Flutter. I like software
+that opens and works with no account, no setup and no internet.
 
-## اللي بنيته
+## Projects
 
-### Body Dots — جسمك على الشاشة، بالعربي
+### Arabic AAC board
 
-![Body Dots](https://raw.githubusercontent.com/samygamalelshaeir-lab/body-dots/main/docs/shots/distance.png)
+A speech board for people who cannot speak. They pick a phrase in Egyptian Arabic,
+confirm it, and the app says it out loud. It can be driven by a mouse, a hand, the
+head, or by looking at the screen after a four point calibration. There are five
+categories, a writing board, and three voices for the ten core phrases. It runs as
+one Windows file with no Python install, and the same board is built for the
+browser.
 
-الكاميرا بتشوف اللي واقف قدامها وترسمه كنقط متوصلة بخطوط، وبعدين تقيس الطول (بعد
-معايرة مرة واحدة) والوزن اللي بتكتبه، وميل الكتفين والجذع، وفرق طول الرجلين، وزاوية
-الركبة، وزاوية الراس والرقبة من الجنب، وتطلع تقرير PDF بالعربي، وكل قياس جنبه المدى
-المنشور اللي بيتقارن بيه ومصدره. مش جهاز طبي ومش بيشخّص.
+[Try the web version](https://samygamalelshaeir-lab.github.io/arabic-aac-demo/)
 
-[الكود](https://github.com/samygamalelshaeir-lab/body-dots) · [نزّل الـ exe](https://github.com/samygamalelshaeir-lab/body-dots/releases/latest)
+### Body Dots
 
-### Hand Control — لابك بإيدك
+A webcam app that draws the person in front of the camera as dots joined by bones,
+then measures a few things about how they stand: height from one typed calibration,
+typed weight, BMI, shoulder and trunk tilt, leg length difference, knee angle, and a
+side view head and neck angle. Every number comes with the published range it is
+compared with and where that range comes from, and it writes an Arabic PDF report.
+It is not a medical device and does not diagnose anything.
 
-![Hand Control](https://raw.githubusercontent.com/samygamalelshaeir-lab/hand-control/main/docs/shots/hand-control.png)
+[Code](https://github.com/samygamalelshaeir-lab/body-dots) ·
+[Download the exe](https://github.com/samygamalelshaeir-lab/body-dots/releases/latest)
 
-كاميرا اللاب بتقرا حركة إيدك وتحوّلها لماوس وكيبورد: 20 حركة، من الكف المفتوح
-للقرصة للسكرول وتغيير النوافذ. MediaPipe بيلقط 21 نقطة في الإيد، و pyautogui بينفّذ،
-والبرنامج كله في exe واحد لويندوز.
+### Hand Control
 
-[الكود](https://github.com/samygamalelshaeir-lab/hand-control) · [نزّل الـ exe](https://github.com/samygamalelshaeir-lab/hand-control/releases/latest)
+The laptop camera reads your hand and turns it into a mouse and keyboard. Twenty
+gestures, from the open palm to the pinch to scroll and window switching. MediaPipe
+tracks 21 points on the hand, pyautogui does the clicking, and the whole thing ships
+as one Windows exe.
 
-### حاجات تانية
+[Code](https://github.com/samygamalelshaeir-lab/hand-control) ·
+[Download the exe](https://github.com/samygamalelshaeir-lab/hand-control/releases/latest)
 
-- **Medical appointment app** — تطبيق مواعيد طبية بـ Flutter و Firebase: حسابات دكاترة
-  ومرضى، بحث بالتخصص، وحجز. [ديمو مباشر](https://medical-appointment-demo-19795.web.app)
-  · [الكود](https://github.com/samygamalelshaeir-lab/medical-appointment-system)
-- **Fake news detection** — مقارنة 3 موديلات scikit-learn على 44,898 خبر بـ TF-IDF،
-  والنتيجة على 8,980 خبر مش داخلين في التدريب.
-  [الكود](https://github.com/samygamalelshaeir-lab/Fake-New-Detection-Project)
+### Style Check
 
-## الأدوات اللي بستخدمها
+Paste a news article in Arabic or English and it gives an estimate from the writing
+style, with a figure for how strong that estimate is. It is not a fact checker and
+it never says a story is true or false. The page shows the measured numbers,
+including the ones that make the tool look bad.
 
-Python, Flutter و Dart, C++ و Java من الكلية, OpenCV و MediaPipe, scikit-learn,
-Firebase (Auth, Firestore, Hosting), Git و GitHub, PyInstaller.
+[Try it in the browser](https://samygamalelshaeir-lab.github.io/style-check/) ·
+[Code](https://github.com/samygamalelshaeir-lab/style-check)
 
-## بدوّر على إيه
+### Medical appointment app
 
-تدريب (internship) في Flutter أو الويب أو الأمن السيبراني، عن بعد أو في مصر. ومفتوح
-لشغل حر صغير في Flutter و Python.
+Flutter and Firebase. Patients search by specialty and book a slot, doctors approve
+or reject the booking, and the app runs in Arabic and English with full RTL support.
+It has online video consultations and an installable web version. The payment step is
+a demo and nothing is charged.
 
-## إزاي تكلمني
+[Live demo](https://medical-appointment-demo-19795.web.app) ·
+[Code](https://github.com/samygamalelshaeir-lab/medical-appointment-system)
 
-- جيت هاب: [@samygamalelshaeir-lab](https://github.com/samygamalelshaeir-lab)
+### Fake news detection
+
+A university machine learning project: TF-IDF features and three scikit-learn
+classifiers compared on 44,898 articles, scored on a held out set.
+
+[Code](https://github.com/samygamalelshaeir-lab/Fake-New-Detection-Project)
+
+## Tools I use
+
+Python, Flutter and Dart, C++ and Java from university, OpenCV and MediaPipe,
+scikit-learn, Firebase (Auth, Firestore, Hosting), Git, PyInstaller.
+
+## What I am looking for
+
+An internship in Flutter, web or security, remote or in Egypt. I am also open to
+small freelance work in Flutter and Python.
+
+## How to reach me
+
+- GitHub: [@samygamalelshaeir-lab](https://github.com/samygamalelshaeir-lab)
 - LinkedIn: [samy-gamal-elshaeir](https://www.linkedin.com/in/samy-gamal-elshaeir-181b48357)
 - Fiverr: [samygamalelshae](https://www.fiverr.com/samygamalelshae)
-
----
-
-## English
-
-Computer science student at King Salman International University, Egypt. Third year,
-graduating 2028. I build small projects end to end and put them where people can open
-them: Body Dots (webcam body tracking with posture measurements and an Arabic PDF
-report), Hand Control (twenty hand gestures that drive the mouse and keyboard), a
-Flutter and Firebase appointment app, and a scikit-learn text classification
-comparison.
-
-I like software that opens and works: no account, no setup, no internet.
-
-**Looking for** an internship in Flutter, web or security, remote or in Egypt, and open
-to small freelance Flutter and Python work.
