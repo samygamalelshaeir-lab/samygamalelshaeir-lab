@@ -21,6 +21,7 @@ I build small apps end to end: the idea, the code, and the version people can do
 | **Body Dots** | Webcam body tracking, with measurements against published ranges and an Arabic PDF report. | [Code](https://github.com/samygamalelshaeir-lab/body-dots) · [Download](https://github.com/samygamalelshaeir-lab/body-dots/releases/latest) |
 | **Hand Control** | Twenty hand gestures that drive the mouse and keyboard from the laptop camera. | [Code](https://github.com/samygamalelshaeir-lab/hand-control) · [Download](https://github.com/samygamalelshaeir-lab/hand-control/releases/latest) |
 | **Style Check** | An estimate of a news article from its writing style, with the measured numbers published. | [Web demo](https://samygamalelshaeir-lab.github.io/style-check/) · [Code](https://github.com/samygamalelshaeir-lab/style-check) |
+| **Symptom Lab** | Symptoms in Arabic or English, ranked against a research dataset, with danger signs flagged before anything else. A ranking, not a diagnosis. | [Live demo](https://samygamalelshaeir-lab.github.io/symptom-lab/) · [Code](https://github.com/samygamalelshaeir-lab/symptom-lab) |
 | **Medical appointment app** | Flutter and Firebase booking for clinics, in Arabic and English with full RTL. | [Live demo](https://medical-appointment-demo-19795.web.app) · [Code](https://github.com/samygamalelshaeir-lab/medical-appointment-system) |
 | **Fake news detection** | TF-IDF features and three scikit-learn classifiers compared on 44,898 articles. | [Code](https://github.com/samygamalelshaeir-lab/Fake-New-Detection-Project) |
 
